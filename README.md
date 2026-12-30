@@ -24,7 +24,7 @@
 
 <br/><br/>
 
-[Website](https://decima.in) · [Block Explorer](https://mempool.sovereignchain.in) · [X](https://x.com/sovchain) · [Contact](mailto:legal@decima.in)
+[Website](https://decima.in) · [Block Explorer](https://mempool.sovereignchain.in) · [X](https://x.com/sovchain) · [Contact](mailto:legal@decima.in) · [Google Playstore](https://play.google.com/store/apps/details?id=com.mainnet.bitcoin)
 
 </div>
 
@@ -93,20 +93,16 @@ Download the latest release directly from this repository.
 
 </div>
 
-For previous versions, visit the [Releases](../../releases) section.
-
 ## Installation Instructions
 
-1. Open the latest release in this repository.
-2. Download the Bitcoin Wallet APK.
-3. Open the downloaded APK on your Android device.
-4. If prompted, allow installation from the source used to download the APK.
-5. Complete the installation.
-6. Open Bitcoin Wallet.
+1. Visit [Google Playstore](https://play.google.com/store/apps/details?id=com.mainnet.bitcoin)
+2. Install the App.
+3. Open the installed Green Wallet app on your Android device.
+4. Add Wallet.
+5. Note down the secret keys.
+6. Access your secure wallet.
 
 The application comes with its designated network configuration already integrated.
-
-**Note:** Android may display a security warning when installing applications outside Google Play. Only install APKs obtained from the official releases published in this repository.
 
 ## Technical Information
 
@@ -115,14 +111,14 @@ The application comes with its designated network configuration already integrat
 
 | Parameter | Details |
 |:---|:---|
-| Application Name | Bitcoin Wallet |
+| Application Name | Green Wallet |
 | Package Identifier | `com.mainnet.bitcoin` |
 | Platform | Android |
 | Application Framework | React Native |
 | Wallet Foundation | BlueWallet open-source project |
-| Network Software Foundation | Bitcoin Core 24.x |
-| Distribution | Direct APK distribution |
-| Operator | Decima Technologies India |
+| Network Software Foundation | Original Bitcoin Core 24.x |
+| Distribution | Google Play Store |
+| Network Owner | Decima Technologies India |
 
 </details>
 
@@ -135,7 +131,7 @@ The application does not expose alternative Electrum server selection or alterna
 
 Network connectivity:
 
-- Electrum server: `electrum.sovereignchain.in:50001`
+- Electrum server: `electrum.sovereignchain.in:50002`
 - Block explorer: `https://mempool.sovereignchain.in`
 
 </details>
@@ -156,9 +152,9 @@ Transactions cannot be sent from Sovereign Bitcoin Mainnet to the Decentralized 
 
 ## Open-Source Acknowledgement
 
-Bitcoin Wallet is a customised distribution based on the official **BlueWallet open-source project**.
+Green Wallet is a customised distribution based on the official **BlueWallet open-source project**.
 
-We acknowledge the original developers, Satoshi Nakamoto and contributors whose work made this distribution possible.
+We acknowledge the original developers of Blue Wallet, Mempool Space, Satoshi Nakamoto and contributors whose work made this distribution possible.
 
 The relevant open-source licensing notices and copyright attributions are retained in accordance with the applicable licence requirements.
 
@@ -168,13 +164,10 @@ The relevant open-source licensing notices and copyright attributions are retain
 
 Users are encouraged to:
 
-- Download application packages exclusively from the official repository releases.
+- Download application packages exclusively from the official google play store link only.
 - Check the release version before installation.
-- Verify the published SHA-256 checksum against the downloaded APK.
 - Keep the application updated using subsequent official releases.
 - Exercise appropriate care when managing wallet credentials and recovery information.
-
-SHA-256 checksums will be published alongside individual APK releases.
 
 ## About Decima Technologies
 
@@ -198,7 +191,7 @@ SHA-256 checksums will be published alongside individual APK releases.
 
 <br/>
 
-[Website](https://decima.in) · [GitHub Releases](../../releases) · [Block Explorer](https://mempool.sovereignchain.in)
+[Website](https://decima.in) · [GitHub Releases](../../releases) · [Block Explorer](https://mempool.sovereignchain.in) · [Google Playstore](https://play.google.com/store/apps/details?id=com.mainnet.bitcoin)
 
 <br/>
 
