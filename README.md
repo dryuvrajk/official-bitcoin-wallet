@@ -60,7 +60,7 @@ The application is configured to communicate with the following network infrastr
 | Network | Bitcoin Mainnet operated by Decima Technologies |
 | Network Operator | Decima Technologies India |
 | Electrum Server | `electrum.sovereignchain.in` |
-| Electrum Port | `50001` |
+| Electrum Port | `50002` |
 | Protocol | TCP |
 | Block Explorer | `mempool.sovereignchain.in` |
 | Explorer Protocol | HTTPS |
